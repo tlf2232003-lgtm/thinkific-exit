@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'none'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none';">
+  <title>ThinkificExit — Offline Thinkific Export &amp; Backup Checklist</title>
+  <meta name="description" content="Thinkific Free accounts lose self-export on Dec 31, 2026. Organize exported CSVs and assets offline and flag non-exportable quiz questions &amp; community threads.">
+  <link rel="canonical" href="https://tlf2232003-lgtm.github.io/thinkific-exit/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="ThinkificExit — Offline Thinkific Export &amp; Backup Checklist">
+  <meta property="og:description" content="Thinkific Free accounts lose self-export on Dec 31, 2026. Organize exported CSVs and assets offline and flag non-exportable quiz questions &amp; community threads.">
+  <meta property="og:url" content="https://tlf2232003-lgtm.github.io/thinkific-exit/">
+  <meta property="og:image" content="https://tlf2232003-lgtm.github.io/thinkific-exit/assets/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="ThinkificExit — Offline Thinkific Export &amp; Backup Checklist">
+  <meta name="twitter:description" content="Thinkific Free accounts lose self-export on Dec 31, 2026. Organize exported CSVs and assets offline and flag non-exportable quiz questions &amp; community threads.">
+  <meta name="twitter:image" content="https://tlf2232003-lgtm.github.io/thinkific-exit/assets/og-image.png">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "ThinkificExit",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "Web Browser (100% Offline)",
+    "url": "https://tlf2232003-lgtm.github.io/thinkific-exit/",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+    "description": "100% offline Thinkific Dec 31, 2026 limited-Free backup checklist and exported CSV organizer."
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Is my Thinkific content deleted or permanently locked from export after Dec 31, 2026?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. Per Thinkific's Changes to Free Accounts FAQ, existing Free accounts move to limited Free on Dec 31, 2026: you cannot self-export, edit, or publish, and existing students keep 60 days of access. Content is not deleted, and you can contact Thinkific Support later for temporary export access or student record copies, or restart a paid plan."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Are existing Thinkific Basic plan users being forced onto Start at $109/month?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. Basic closed to new sign-ups, upgrades, and downgrades on Nov 1, 2026, but existing Basic subscribers keep their plan, price, and features unless they cancel or switch plans. Start ($109/month or $978/year) is the lowest plan for new creators."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does the Thinkific Quiz Results CSV include my quiz questions?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. Thinkific's export guide notes that Quiz/Survey Results CSVs contain student submissions, not the quiz questions themselves. Text lessons, quiz questions, community posts/comments/reactions, and course reviews are not included in native exports."
+        }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <div class="wrap">
+    <header class="hero">
+      <div class="badges">
+        <span class="badge accent">Dec 31, 2026 · Limited Free Transition</span>
+        <span class="badge ok">100% Offline · CSP connect-src 'none'</span>
+        <span class="badge">Zero Uploads · Zero Affiliate Links</span>
+      </div>
+      <h1>Audit Your Thinkific Backup Offline Before Dec 31, 2026</h1>
+      <p class="subtitle">
+        Starting <strong>December 31, 2026</strong>, existing Thinkific Free accounts move to <strong>limited Free</strong> — self-export ends (you must contact Support afterward for temporary export access), and existing students keep <strong>60 days</strong> of access.
+        Drop your exported CSVs locally to verify what's backed up and catch every item Thinkific officially cannot export.
+      </p>
+      <div class="fact-strip">
+        <div class="fact-box">
+          <strong>Limited Free (Dec 31, 2026)</strong>
+          No create/edit/publish, no self-export, no new enrollments. Existing students keep 60-day access. Content is <strong>not deleted</strong>; contact Support if you need export access later.
+        </div>
+        <div class="fact-box">
+          <strong>Basic vs. Start Pricing</strong>
+          Existing <strong>Basic</strong> accounts stay unchanged (closed to new sign-ups Nov 1, 2026; cannot return if canceled). Lowest new plan is <strong>Start: $109/mo or $978/yr</strong>.
+        </div>
+        <div class="fact-box">
+          <strong>Paid Cancellations After Dec 31</strong>
+          Paid accounts that cancel or fail to renew after Dec 31, 2026 also move to limited Free — export before canceling.
+        </div>
+        <div class="fact-box">
+          <strong>No One-Click Course Export</strong>
+          CSVs export separately (Users, Leads, per-course Progress, Quiz Results). Quiz questions, community posts &amp; reviews are <strong>not exportable</strong>.
+        </div>
+      </div>
+    </header>
+
+    <section class="grid-2">
+      <div class="card">
+        <h2>1. Reconcile Your Exported Thinkific CSVs (Local Only)</h2>
+        <p class="muted">
+          Drop multiple exported CSV files (Users, Leads, per-course Progress, Quiz/Survey Results) to verify coverage in-browser with zero uploads.
+        </p>
+        <div class="btn-row">
+          <button type="button" id="btnLoadDemo" class="primary">Load Demo Progress CSV</button>
+          <label for="csvFiles" class="btn-link" style="margin:0;">Add Exported CSV File(s)</label>
+          <input type="file" id="csvFiles" accept=".csv,.txt" multiple style="display:none;">
+          <button type="button" id="btnParseText">Add Pasted CSV</button>
+          <button type="button" id="btnClear">Clear</button>
+        </div>
+        <label for="csvInput">Or Paste a Single CSV Snippet</label>
+        <textarea id="csvInput" spellcheck="false" placeholder="User ID,First Name,Last Name,Email,..."></textarea>
+      </div>
+
+      <div class="card">
+        <h2>2. Account Status &amp; Dec 31 Impact Check</h2>
+        <label for="planSelect">Your Current Thinkific Plan</label>
+        <select id="planSelect">
+          <option value="free" selected>Free Plan (Moving to Limited Free on Dec 31, 2026)</option>
+          <option value="basic">Existing Basic Plan (Grandfathered — Closed Nov 1, 2026)</option>
+          <option value="paid_canceling">Paid Plan (Planning to Cancel After Dec 31, 2026)</option>
+          <option value="paid_active">Active Paid Plan (Start / Grow / Expand)</option>
+        </select>
+        <div id="planBanner" class="alert"></div>
+
+        <h3>Quick Pre-Dec-31 Backup Checklist</h3>
+        <div class="check-item"><input type="checkbox"><span>Exported <strong>Users</strong> &amp; <strong>Leads</strong> CSVs separately</span></div>
+        <div class="check-item"><input type="checkbox"><span>Exported <strong>Course Progress</strong> &amp; <strong>Quiz/Survey Results</strong> CSVs for every course</span></div>
+        <div class="check-item"><input type="checkbox"><span>Downloaded PDFs, audio &amp; media assets individually</span></div>
+        <div class="check-item"><input type="checkbox"><span>Manually copied <strong>text lessons</strong> and <strong>quiz questions</strong> (Quiz Results CSV ≠ questions)</span></div>
+        <div class="check-item"><input type="checkbox"><span>Saved <strong>Community posts/comments/reactions</strong> &amp; <strong>course reviews</strong> manually</span></div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>3. Local CSV Export Inventory</h2>
+      <div class="kpi-grid">
+        <div class="kpi">
+          <div class="label">CSV Files Loaded</div>
+          <div class="val info" id="kpiFiles">0</div>
+          <div class="sub">Processed in-browser only</div>
+        </div>
+        <div class="kpi">
+          <div class="label">Total Rows</div>
+          <div class="val" id="kpiRows">0</div>
+          <div class="sub">Across loaded CSVs</div>
+        </div>
+        <div class="kpi">
+          <div class="label">Unique Emails (Max File)</div>
+          <div class="val ok" id="kpiEmails">0</div>
+          <div class="sub">Student / lead records</div>
+        </div>
+        <div class="kpi">
+          <div class="label">Core CSV Types Missing</div>
+          <div class="val warn" id="kpiMissingCsv">4</div>
+          <div class="sub" id="kpiMissingSub">—</div>
+        </div>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Filename</th>
+              <th>Detected Export Type</th>
+              <th>Rows</th>
+              <th>Unique Emails</th>
+            </tr>
+          </thead>
+          <tbody id="filesBody"></tbody>
+        </table>
+      </div>
+
+      <h3>Official Thinkific Export Matrix (What Exports vs. What Doesn't)</h3>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Content / Data Type</th>
+              <th>Official Export Path</th>
+              <th>Important Caveat</th>
+            </tr>
+          </thead>
+          <tbody id="matrixBody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="pro-box">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;">
+        <h2 style="margin:0;">ThinkificExit Pro Offline Pack — <span class="js-price">$15</span> One-Time</h2>
+        <span id="proStatusBadge" class="badge accent">Free Mode (Preview)</span>
+      </div>
+      <p class="muted" style="margin:8px 0 12px;">
+        Standalone offline HTML bundle with pre-unlocked exports: full Pre-Dec-31 Backup &amp; Gap Checklist (.md),
+        local CSV inventory JSON manifest, and Dec 31 + 60-day student-access deadline calendar (.ics).
+      </p>
+      <div class="btn-row">
+        <a id="proCheckoutLink" class="btn-link" href="https://soldevtools.sell.app" target="_blank" rel="noopener noreferrer">Get Pro Offline ZIP (<span class="js-price">$15</span>)</a>
+        <button type="button" id="btnExportChecklist" class="pro" disabled>Export Backup Checklist (.md)</button>
+        <button type="button" id="btnExportManifest" class="pro" disabled>Export CSV Inventory (.json)</button>
+        <button type="button" id="btnExportIcs" class="pro" disabled>Export Dec 31 &amp; 60-Day Deadlines (.ics)</button>
+      </div>
+      <div class="row" style="margin-top:12px;align-items:end;max-width:480px;">
+        <div>
+          <label for="unlockCode">Have a Pro Unlock Code?</label>
+          <input type="text" id="unlockCode" placeholder="THKEX-PRO-XXXX">
+        </div>
+        <div>
+          <button type="button" id="btnUnlock" style="width:100%;justify-content:center;">Unlock</button>
+        </div>
+      </div>
+      <p id="unlockMsg" class="muted" style="margin:6px 0 0;"></p>
+    </section>
+
+    <section class="card faq" style="margin-top:18px;">
+      <h2>Frequently Asked Questions &amp; Related Open-Source Tools</h2>
+      <details open>
+        <summary>What happens if I miss Dec 31, 2026 on a Free account?</summary>
+        <p>Your account becomes limited Free: self-export, editing, publishing, and new student sign-ups stop, while existing students retain 60 days of access. Your content is <strong>not deleted</strong> — you can contact Thinkific Support to request temporary export access or student record copies, or restart a paid plan to restore full access.</p>
+      </details>
+      <details>
+        <summary>Are there other open-source Thinkific export tools?</summary>
+        <p>Yes — instructor-focused tools already exist on GitHub, including <a href="https://github.com/visakanj/course-scraper-extension" target="_blank" rel="noopener noreferrer">Thinkific Course Scraper</a> (Chrome extension for course structure/content JSON) and <a href="https://github.com/sumeetweb/Thinki-Downloader" target="_blank" rel="noopener noreferrer">Thinki-Downloader</a>. ThinkificExit complements them by organizing your official exported CSVs locally and tracking the exact non-exportable gaps before Dec 31.</p>
+      </details>
+      <details>
+        <summary>How much is Thinkific Start vs. Basic?</summary>
+        <p>Basic closed to new sign-ups, upgrades, and downgrades on Nov 1, 2026, while existing Basic users keep their plan and price unchanged unless they cancel or switch. For new creators, Start is the lowest tier at <strong>$109/month</strong> or <strong>$978/year</strong> (displayed as ~$82/mo).</p>
+      </details>
+    </section>
+
+    <footer>
+      Independent offline utility — not affiliated with Thinkific. Official references:
+      <a href="https://support.thinkific.com/hc/en-us/articles/44783822637719-Changes-to-Free-Accounts-FAQ" target="_blank" rel="noopener noreferrer">Changes to Free Accounts FAQ</a> ·
+      <a href="https://support.thinkific.com/hc/en-us/articles/360056548394-How-Can-I-Export-My-Content" target="_blank" rel="noopener noreferrer">How Can I Export My Content</a>.
+      Zero uploads (<span class="mono">connect-src 'none'</span>) · Zero affiliate links.
+    </footer>
+  </div>
+
+  <script src="assets/config.js"></script>
+  <script src="assets/affiliates.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>
